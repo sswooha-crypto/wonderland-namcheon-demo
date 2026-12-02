@@ -804,11 +804,11 @@
 
     <!-- 1. HERO: Exact Message Match to Reel #01 + 4 Proof Badges Above the Fold -->
     <section class="hero">
-      <div class="eyebrow"><span class="dot"></span> 유치 · 초등 · 중등 실력 기준 수준별 지도</div>
+      <div class="eyebrow"><span class="dot"></span> 유치부 입학 상담 · 초·중등 실력 기준 수준별 지도</div>
       <h1>초등 5학년이 <span class="hl">수능 영어 듣기</span>를<br />만점 받았다면?</h1>
       <p class="hero-sub">
         원더랜드에선, 실제 아이들의 이야기입니다.<br />
-        유치부에서 시작해 초등·중등·특목고·대학까지 이어지는 영어 실력을 정밀 진단으로 확인해 보세요.
+        유치부 입학 상담부터 초등·중등·특목고·대학까지 이어지는 영어 로드맵을 확인해 보세요.
       </p>
 
       <div class="proof-grid">
@@ -831,10 +831,10 @@
       </div>
 
       <div class="cta-stack">
-        <a class="btn-primary" href="#booking">1분 무료 레벨테스트 예약하기 →</a>
+        <a class="btn-primary" href="#booking">1분 무료 입학 상담 · 초·중등 레벨테스트 예약 →</a>
         <a class="btn-secondary" href="tel:051-628-8001">📞 남천점 입학 상담 바로 연결 (051-628-8001)</a>
       </div>
-      <p class="hero-note">※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 방문 전 예약제 진단</p>
+      <p class="hero-note">※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 유치부(유아)는 별도 레벨테스트 없이 학부모 입학 상담으로 진행됩니다.</p>
     </section>
 
     <!-- 2. 30-Second Flagship Cinema Reel Live Preview -->
@@ -958,33 +958,34 @@
         <div class="pillar">
           <div class="pillar-num">03</div>
           <div>
-            <h3>정밀 진단 기반 실력별 맞춤 반편성</h3>
-            <p>입학 전 1:1 영어 실력 정밀 진단으로 아이의 현재 위치와 가장 빠른 성장 반을 제안합니다.</p>
+            <h3>초·중등 정밀 진단 기반 실력별 맞춤 반편성</h3>
+            <p>초등부·중등부는 1:1 영어 실력 진단을 통해 아이에게 가장 잘 맞는 반을 제안하며, 유치부는 별도 시험 없이 학부모님 입학 상담으로 안내합니다.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. 30-Second Zero-Friction Level-Test Booking Form -->
+    <!-- 6. 30-Second Zero-Friction Booking Form (초·중등 레벨테스트 / 유치부 입학상담 분리 준법!) -->
     <section class="section" id="booking">
-      <div class="section-label">FREE LEVEL TEST</div>
-      <h2 class="section-title">우리 아이 현재 영어 실력,<br />무료 레벨테스트로 확인하세요</h2>
+      <div class="section-label">CONSULTATION &amp; LEVEL TEST</div>
+      <h2 class="section-title">남천점 입학 상담 ·<br />초·중등 무료 레벨테스트 예약</h2>
       <p class="section-desc">
-        학년과 연락처만 남기시면 남천점 상담실에서 <strong>1:1 정밀 진단 일정</strong>을 안내해 드립니다.
+        학년과 연락처만 남기시면 남천점 상담실에서 일정을 안내해 드립니다.<br />
+        <small style="color:#E6C98B;">※ 유치부(5~7세)는 별도 입회 테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.</small>
       </p>
 
       <div class="form-card">
         <form id="bookingForm" name="wonderland-level-test" method="POST" data-netlify="true">
           <input type="hidden" name="form-name" value="wonderland-level-test" />
-          <input type="hidden" name="grade" id="gradeInput" value="초등부 (초1~초6)" />
+          <input type="hidden" name="grade" id="gradeInput" value="초등부 (초1~초6 · 레벨테스트)" />
           <input type="hidden" name="time_pref" id="timeInput" value="오후 (14:00~18:00)" />
 
           <div class="field">
             <label>1. 아이 학년 선택</label>
             <div class="chip-group" id="gradeChips">
-              <button type="button" class="chip" data-val="유치부 (5~7세)">유치부 (5~7세)</button>
-              <button type="button" class="chip selected" data-val="초등부 (초1~초6)">초등부 (초1~초6)</button>
-              <button type="button" class="chip" data-val="중등부 (중1~중3)">중등부 (중1~중3)</button>
+              <button type="button" class="chip" data-val="유치부 (5~7세 · 학부모 입학상담)">유치부 (입학상담)</button>
+              <button type="button" class="chip selected" data-val="초등부 (초1~초6 · 레벨테스트)">초등부 (초1~초6)</button>
+              <button type="button" class="chip" data-val="중등부 (중1~중3 · 레벨테스트)">중등부 (중1~중3)</button>
             </div>
           </div>
 
@@ -1002,11 +1003,11 @@
             <input class="input" id="parentPhone" name="phone" type="tel" inputmode="tel" placeholder="예: 010-1234-5678" required />
           </div>
 
-          <button type="submit" class="btn-primary">무료 레벨테스트 일정 안내받기 →</button>
+          <button type="submit" class="btn-primary" id="submitBookingBtn">상담 · 레벨테스트 일정 안내받기 →</button>
         </form>
 
         <div class="confirm-box" id="confirmBox">
-          <div class="confirm-title">✓ 레벨테스트 예약 요청이 준비되었습니다</div>
+          <div class="confirm-title">✓ 상담 예약 요청이 준비되었습니다</div>
           <p class="confirm-desc" id="confirmSummary"></p>
           <div class="confirm-actions">
             <a class="mini-btn gold" id="directCallBtn" href="tel:051-628-8001">📞 바로 전화 연결</a>
@@ -1020,8 +1021,8 @@
     <footer class="footer">
       <div class="footer-title">원더랜드 영어학원 남천점</div>
       <div>주소: 부산 수영구 광남로 60, 광명빌딩 4층</div>
-      <div>입학 · 레벨테스트 상담: <strong style="color:#E6C98B;">051-628-8001</strong></div>
-      <div>대상: 유치부 · 초등부 · 중등부</div>
+      <div>입학 · 초·중등 레벨테스트 상담: <strong style="color:#E6C98B;">051-628-8001</strong></div>
+      <div>대상: 유치부(무시험 입학 상담) · 초등부 · 중등부</div>
 
       <div class="map-row">
         <a class="map-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%2060" target="_blank" rel="noopener">📍 네이버 지도 길찾기</a>
@@ -1029,7 +1030,8 @@
       </div>
 
       <p class="footnote">
-        ※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 개인별 학습 기간 및 성취도에 따라 결과는 달라질 수 있습니다.
+        ※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 개인별 학습 기간 및 성취도에 따라 결과는 달라질 수 있습니다.<br />
+        ※ 유아(유치부)는 관련 법령에 따라 입회 전 별도 레벨테스트·선발 시험 없이 학부모님 입학 상담으로 진행됩니다.
       </p>
 
       <!-- Subtle Optional B2B Sales Pitch Inspector (Collapsed by default!) -->
@@ -1046,7 +1048,7 @@
     <!-- Sticky Thumb-Zone Bottom CTA Bar -->
     <nav class="sticky-bar" aria-label="빠른 상담 메뉴">
       <a class="sticky-call" href="tel:051-628-8001">📞 전화 상담</a>
-      <a class="sticky-book" href="#booking">무료 레벨테스트 예약</a>
+      <a class="sticky-book" href="#booking">입학 상담 · 초·중등 테스트</a>
     </nav>
   </main>
 
@@ -1078,21 +1080,21 @@
             '파닉스와 스토리북 읽기를 연계해 초등 원서 정독으로 매끄럽게 이어집니다.',
             '초등 진학 시 학원을 옮길 필요 없이 검증된 초등 심화 트랙으로 자연 승급합니다.'
           ],
-          result: '✨ 유치부 핵심 목표: 영어에 대한 자신감 형성 → 초등 저학년 원서 독해·말하기 조기 안착',
-          cta: '유치부 무료 입학 상담 신청하기 →',
-          chipVal: '유치부 (5~7세)'
+          result: '✨ 유치부 안내: 유아 별도 레벨테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.',
+          cta: '유치부 무료 학부모 입학 상담 신청하기 →',
+          chipVal: '유치부 (5~7세 · 학부모 입학상담)'
         },
         elem: {
           tag: '초등부 (초1~초6) · 학년의 한계를 넘는 심화 영어',
           title: '초등 시기에 이미 수능 듣기와<br />원서 토론의 탄탄한 뼈대를 세웁니다',
           bullets: [
             '원어민·한국인 교사 균형 수업으로 말하기 유창성과 정확한 독해·문법을 동시에 잡습니다.',
-            '학년이 아닌 정밀 레벨테스트 결과에 따른 실력별 맞춤 반편성을 운영합니다.',
+            '학년이 아닌 초등 정밀 레벨테스트 결과에 따른 실력별 맞춤 반편성을 운영합니다.',
             '원서 정독·에세이·발표 훈련을 통해 중등 내신과 대외 경시대회까지 자연스럽게 연결합니다.'
           ],
           result: '🏆 초등부 실제 성과: 초5·6 수능 영어 듣기 만점 · TOEIC Bridge 만점 · 동성초 대상 · 고려대 영어대회 수상',
           cta: '초등부 무료 레벨테스트 신청하기 →',
-          chipVal: '초등부 (초1~초6)'
+          chipVal: '초등부 (초1~초6 · 레벨테스트)'
         },
         mid: {
           tag: '중등부 (중1~중3) · 내신 A등급에서 특목고·대학까지',
@@ -1104,7 +1106,7 @@
           ],
           result: '🎓 중등·진학 실제 성과: 중등 90점+ 내신 A등급 · 부산국제고·외고 진학 · TOEFL 95+ · TOEIC 910',
           cta: '중등부 정밀 진단 · 레벨테스트 신청하기 →',
-          chipVal: '중등부 (중1~중3)'
+          chipVal: '중등부 (중1~중3 · 레벨테스트)'
         }
       };
 
@@ -1117,7 +1119,7 @@
       const gradeInput = document.getElementById('gradeInput');
       const gradeChips = document.querySelectorAll('#gradeChips .chip');
 
-      let currentChipVal = '초등부 (초1~초6)';
+      let currentChipVal = '초등부 (초1~초6 · 레벨테스트)';
 
       function selectGradeChip(val) {
         currentChipVal = val;
@@ -1181,8 +1183,10 @@
           body
         }).catch(() => {});
 
-        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />지금 바로 전화 또는 문자로 연결하시면 가장 빠르게 진단 일정을 잡으실 수 있습니다.`;
-        const smsText = encodeURIComponent(`[원더랜드 남천점 무료 레벨테스트 신청]\n학년: ${grade}\n희망시간: ${timePref}\n연락처: ${phone}`);
+        const isKinder = grade.startsWith('유치부');
+        const reqLabel = isKinder ? '유치부 입학 상담' : '무료 레벨테스트';
+        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />지금 바로 전화 또는 문자로 연결하시면 가장 빠르게 ${isKinder ? '입학 상담' : '진단'} 일정을 잡으실 수 있습니다.`;
+        const smsText = encodeURIComponent(`[원더랜드 남천점 ${reqLabel} 신청]\n구분: ${grade}\n희망시간: ${timePref}\n연락처: ${phone}`);
         directSmsBtn.href = `sms:051-628-8001?&body=${smsText}`;
         confirmBox.classList.add('show');
         confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
