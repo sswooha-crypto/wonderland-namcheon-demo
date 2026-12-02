@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>원더랜드 영어학원 남천점 | 초등 5학년 수능 영어 듣기 만점 · 무료 레벨테스트</title>
-  <meta name="description" content="유치부에서 초등·중등·특목고·대학까지. 원더랜드 영어학원 남천점 1분 무료 영어 실력 정밀 진단 및 레벨테스트 예약 (051-628-8001)." />
+  <title>원더랜드 영어학원 남천점 | 4·5·6학년 수능영어듣기만점 · 레벨테스트</title>
+  <meta name="description" content="유아에서 사회인까지. 원더랜드 영어학원 남천점 유치부 오전반/오후반 입학 상담 및 초·중등 레벨테스트 예약 (051-628-8001)." />
   <meta property="og:title" content="초등 5학년이 수능 영어 듣기를 만점 받았다면? | 원더랜드 남천점" />
-  <meta property="og:description" content="유치·초등·중등 실력 기준 수준별 지도 · 무료 레벨테스트 1분 예약" />
+  <meta property="og:description" content="유아·초등·중등 실력 기준 수준별 지도 · 입학 상담 및 레벨테스트 1분 예약" />
   <meta property="og:image" content="./assets/reel01_poster.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -223,21 +223,70 @@
     }
     .btn-primary:active { transform: scale(0.985); filter: brightness(0.96); }
 
+    .cta-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
     .btn-secondary {
       width: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      padding: 13px 16px;
+      gap: 6px;
+      padding: 13px 10px;
       border-radius: 13px;
       border: 1px solid rgba(234, 230, 220, 0.26);
       background: rgba(19, 35, 58, 0.72);
       color: #F5F1E8;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
+    }
+    .btn-kakao {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 13px 10px;
+      border-radius: 13px;
+      border: none;
+      background: #FEE500;
+      color: #191919;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .btn-kakao:active { transform: scale(0.985); filter: brightness(0.95); }
+    .mini-btn.kakao { background: #FEE500; color: #191919; }
+    .kakao-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(14px);
+      width: calc(100% - 32px);
+      max-width: 440px;
+      background: rgba(11, 22, 38, 0.96);
+      border: 1px solid rgba(230, 201, 139, 0.55);
+      color: #F5F1E8;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      line-height: 1.48;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 80;
+    }
+    .kakao-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
     .hero-note {
       margin-top: 10px;
@@ -358,7 +407,7 @@
       border: 1px solid rgba(201, 164, 92, 0.35);
     }
 
-    /* Interactive Grade Switcher (유치부 / 초등부 / 중등부) */
+    /* Interactive Grade Switcher (유치부 오전반/오후반 / 초등부 / 중등부) */
     .grade-tabs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -366,16 +415,18 @@
       margin-bottom: 16px;
     }
     .grade-tab {
-      padding: 12px 6px;
+      padding: 11px 6px;
       border-radius: 12px;
       border: 1px solid rgba(11, 22, 38, 0.14);
       background: #FFFFFF;
       color: var(--text-body);
-      font-size: 13.5px;
+      font-size: 13px;
+      line-height: 1.28;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.16s ease;
       text-align: center;
+      word-break: keep-all;
     }
     .grade-tab small {
       display: block;
@@ -804,21 +855,21 @@
 
     <!-- 1. HERO: Exact Message Match to Reel #01 + 4 Proof Badges Above the Fold -->
     <section class="hero">
-      <div class="eyebrow"><span class="dot"></span> 유치부 입학 상담 · 초·중등 실력 기준 수준별 지도</div>
+      <div class="eyebrow"><span class="dot"></span> 유치부 오전반/오후반 입학 상담 · 초·중등 실력 기준 수준별 지도</div>
       <h1>초등 5학년이 <span class="hl">수능 영어 듣기</span>를<br />만점 받았다면?</h1>
       <p class="hero-sub">
         원더랜드에선, 실제 아이들의 이야기입니다.<br />
-        유치부 입학 상담부터 초등·중등·특목고·대학까지 이어지는 영어 로드맵을 확인해 보세요.
+        유치부 오전반/오후반 입학 상담부터 초등·중등·특목고·대학까지 이어지는 영어 로드맵을 확인해 보세요.
       </p>
 
       <div class="proof-grid">
         <div class="proof-card">
           <div class="proof-kicker">초등 고학년</div>
-          <div class="proof-val">초5·6 수능 듣기 만점<br />TOEIC Bridge 만점</div>
+          <div class="proof-val">4·5·6학년 수능영어듣기만점<br />TOEIC Bridge 만점</div>
         </div>
         <div class="proof-card">
           <div class="proof-kicker">대외 수상 실적</div>
-          <div class="proof-val">동성초 영어대회 대상<br />고려대 영어대회 수상</div>
+          <div class="proof-val">동성초 영어말하기대회 다수 수상<br />고려대 영어대회 수상</div>
         </div>
         <div class="proof-card">
           <div class="proof-kicker">중등 · 진학</div>
@@ -831,10 +882,14 @@
       </div>
 
       <div class="cta-stack">
-        <a class="btn-primary" href="#booking">1분 무료 입학 상담 · 초·중등 레벨테스트 예약 →</a>
-        <a class="btn-secondary" href="tel:051-628-8001">📞 남천점 입학 상담 바로 연결 (051-628-8001)</a>
+        <a class="btn-primary" href="#booking">1분 입학 상담 · 초·중등 레벨테스트 예약 →</a>
+        <div class="cta-row-2">
+          <a class="btn-secondary" href="tel:051-628-8001">📞 테스트 전화상담</a>
+          <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
+          <a class="btn-kakao kakao-channel-link" href="#">💬 카카오톡 상담문의</a>
+        </div>
       </div>
-      <p class="hero-note">※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 유치부(유아)는 별도 레벨테스트 없이 학부모 입학 상담으로 진행됩니다.</p>
+      <p class="hero-note">※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 유치부 오전반/오후반(유아)은 별도 레벨테스트 없이 학부모 입학 상담으로 진행됩니다.</p>
     </section>
 
     <!-- 2. 30-Second Flagship Cinema Reel Live Preview -->
@@ -867,11 +922,11 @@
       <div class="section-label">GRADE ROADMAP</div>
       <h2 class="section-title">우리 아이 학년을 선택하면<br />맞춤 학습 로드맵이 열립니다</h2>
       <p class="section-desc">
-        나이가 아니라 <strong>현재 영어 실력 기준</strong>으로 반을 편성해, 유치부터 중등까지 공백 없이 이어집니다.
+        나이가 아니라 <strong>현재 영어 실력 기준</strong>으로 반을 편성해, 유아부터 중등까지 공백 없이 이어집니다.
       </p>
 
       <div class="grade-tabs" role="tablist">
-        <button class="grade-tab" data-grade="kinder" type="button">유치부<small>5~7세</small></button>
+        <button class="grade-tab" data-grade="kinder" type="button">유치부 오전반/오후반<small>5~7세</small></button>
         <button class="grade-tab active" data-grade="elem" type="button">초등부<small>초1~초6</small></button>
         <button class="grade-tab" data-grade="mid" type="button">중등부<small>중1~중3</small></button>
       </div>
@@ -886,30 +941,30 @@
           <li><span class="gp-check">✓</span><span>원서 정독·에세이·발표 훈련을 통해 중등 내신과 대외 경시대회까지 자연스럽게 연결합니다.</span></li>
         </ul>
         <div class="gp-result" id="gpResult">
-          🏆 초등부 실제 성과: 초5·6 수능 영어 듣기 만점 · TOEIC Bridge 만점 · 동성초 대상 · 고려대 영어대회 수상
+          🏆 초등부 실제 성과: 4·5·6학년 수능영어듣기만점 · TOEIC Bridge 만점 · 동성초 영어말하기대회 다수 수상 · 고려대 영어대회 수상
         </div>
-        <button class="gp-cta" id="gpCta" type="button">초등부 무료 레벨테스트 신청하기 →</button>
+        <button class="gp-cta" id="gpCta" type="button">초등부 레벨테스트 신청하기 →</button>
       </div>
     </section>
 
     <!-- 4. 5-Stage Graduate Growth Timeline -->
     <section class="section">
       <div class="section-label">PROVEN TRACK RECORD</div>
-      <h2 class="section-title">유치에서 사회인까지,<br />끊어지지 않는 5단계 성장 곡선</h2>
+      <h2 class="section-title">유아에서 사회인까지,<br />끊어지지 않는 5단계 성장 곡선</h2>
       <p class="section-desc">
         초등 저학년에서 끝나지 않고, 중등 내신과 특목고·대학·글로벌 무대까지 이어지는 로드맵입니다.
       </p>
 
       <div class="timeline">
         <div class="tl-item">
-          <div class="tl-stage">STAGE 01 · 유치부</div>
+          <div class="tl-stage">STAGE 01 · 유치부 오전반/오후반</div>
           <div class="tl-head">영어 사고력의 첫 출발</div>
           <div class="tl-body">자연스러운 몰입 환경에서 듣기·발화 감각과 영어 독서 습관의 기초를 세웁니다.</div>
         </div>
         <div class="tl-item">
           <div class="tl-stage">STAGE 02 · 초등부</div>
-          <div class="tl-head">초5·6 수능 듣기 만점 · 대외 수상</div>
-          <div class="tl-body">동성초 대상 · 고려대 영어대회 · TOEIC Bridge 만점 등 객관적 실력으로 증명합니다.</div>
+          <div class="tl-head">4·5·6학년 수능영어듣기만점 · 대외 수상</div>
+          <div class="tl-body">동성초 영어말하기대회 다수 수상 · 고려대 영어대회 · TOEIC Bridge 만점 등 객관적 실력으로 증명합니다.</div>
         </div>
         <div class="tl-item">
           <div class="tl-stage">STAGE 03 · 중등부</div>
@@ -944,7 +999,7 @@
         <div class="pillar">
           <div class="pillar-num">01</div>
           <div>
-            <h3>유치 → 초등 → 중등 끊김 없는 연계</h3>
+            <h3>유아 → 초등 → 중등 끊김 없는 연계</h3>
             <p>학원을 옮길 때마다 생기는 커리큘럼 단절 없이, 한 흐름으로 내신과 실전 영어를 완성합니다.</p>
           </div>
         </div>
@@ -959,19 +1014,19 @@
           <div class="pillar-num">03</div>
           <div>
             <h3>초·중등 정밀 진단 기반 실력별 맞춤 반편성</h3>
-            <p>초등부·중등부는 1:1 영어 실력 진단을 통해 아이에게 가장 잘 맞는 반을 제안하며, 유치부는 별도 시험 없이 학부모님 입학 상담으로 안내합니다.</p>
+            <p>초등부·중등부는 1:1 영어 실력 진단을 통해 아이에게 가장 잘 맞는 반을 제안하며, 유치부 오전반/오후반은 별도 시험 없이 학부모님 입학 상담으로 안내합니다.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. 30-Second Zero-Friction Booking Form (초·중등 레벨테스트 / 유치부 입학상담 분리 준법!) -->
+    <!-- 6. 30-Second Zero-Friction Booking Form (초·중등 레벨테스트 / 유치부 오전반/오후반 입학상담 분리 준법!) -->
     <section class="section" id="booking">
       <div class="section-label">CONSULTATION &amp; LEVEL TEST</div>
-      <h2 class="section-title">남천점 입학 상담 ·<br />초·중등 무료 레벨테스트 예약</h2>
+      <h2 class="section-title">남천점 입학 상담 ·<br />초·중등 레벨테스트 예약</h2>
       <p class="section-desc">
         학년과 연락처만 남기시면 남천점 상담실에서 일정을 안내해 드립니다.<br />
-        <small style="color:#E6C98B;">※ 유치부(5~7세)는 별도 입회 테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.</small>
+        <small style="color:#E6C98B;">※ 유치부 오전반/오후반(5~7세)은 별도 입회 테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.</small>
       </p>
 
       <div class="form-card">
@@ -983,14 +1038,14 @@
           <div class="field">
             <label>1. 아이 학년 선택</label>
             <div class="chip-group" id="gradeChips">
-              <button type="button" class="chip" data-val="유치부 (5~7세 · 학부모 입학상담)">유치부 (입학상담)</button>
+              <button type="button" class="chip" data-val="유치부 오전반/오후반 (5~7세 · 학부모 입학상담)">유치부 오전반/오후반 (입학상담)</button>
               <button type="button" class="chip selected" data-val="초등부 (초1~초6 · 레벨테스트)">초등부 (초1~초6)</button>
               <button type="button" class="chip" data-val="중등부 (중1~중3 · 레벨테스트)">중등부 (중1~중3)</button>
             </div>
           </div>
 
           <div class="field">
-            <label>2. 통화 편하신 시간대</label>
+            <label>2. 상담 편하신 시간대</label>
             <div class="chip-group" id="timeChips">
               <button type="button" class="chip" data-val="오전 (10:00~13:00)">오전 (10~13시)</button>
               <button type="button" class="chip selected" data-val="오후 (14:00~18:00)">오후 (14~18시)</button>
@@ -1007,11 +1062,12 @@
         </form>
 
         <div class="confirm-box" id="confirmBox">
-          <div class="confirm-title">✓ 상담 예약 요청이 준비되었습니다</div>
+          <div class="confirm-title">✓ 상담 예약 내용이 준비되었습니다</div>
           <p class="confirm-desc" id="confirmSummary"></p>
           <div class="confirm-actions">
-            <a class="mini-btn gold" id="directCallBtn" href="tel:051-628-8001">📞 바로 전화 연결</a>
-            <a class="mini-btn dark" id="directSmsBtn" href="sms:051-628-8001">💬 문자로 바로 전송</a>
+            <a class="mini-btn gold" id="directCallBtn" href="tel:051-628-8001">📞 테스트 전화상담</a>
+            <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
+            <a class="mini-btn kakao kakao-channel-link" id="directKakaoBtn" href="#">💬 카카오톡 상담문의</a>
           </div>
         </div>
       </div>
@@ -1022,16 +1078,18 @@
       <div class="footer-title">원더랜드 영어학원 남천점</div>
       <div>주소: 부산 수영구 광남로 60, 광명빌딩 4층</div>
       <div>입학 · 초·중등 레벨테스트 상담: <strong style="color:#E6C98B;">051-628-8001</strong></div>
-      <div>대상: 유치부(무시험 입학 상담) · 초등부 · 중등부</div>
+      <div>대상: 유치부 오전반/오후반(무시험 입학 상담) · 초등부 · 중등부</div>
 
       <div class="map-row">
-        <a class="map-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%2060" target="_blank" rel="noopener">📍 네이버 지도 길찾기</a>
-        <a class="map-link" href="tel:051-628-8001">📞 전화 바로 걸기</a>
+        <a class="map-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%2060" target="_blank" rel="noopener">📍 네이버 지도</a>
+        <a class="map-link" href="tel:051-628-8001">📞 전화 상담</a>
+        <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
+        <a class="map-link kakao-channel-link" href="#" style="background:rgba(254,229,0,0.14);border-color:rgba(254,229,0,0.45);color:#FEE500;">💬 카톡 문의</a>
       </div>
 
       <p class="footnote">
         ※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 개인별 학습 기간 및 성취도에 따라 결과는 달라질 수 있습니다.<br />
-        ※ 유아(유치부)는 관련 법령에 따라 입회 전 별도 레벨테스트·선발 시험 없이 학부모님 입학 상담으로 진행됩니다.
+        ※ 유아(유치부 오전반/오후반)는 관련 법령에 따라 입회 전 별도 레벨테스트·선발 시험 없이 학부모님 입학 상담으로 진행됩니다.
       </p>
 
       <!-- Subtle Optional B2B Sales Pitch Inspector (Collapsed by default!) -->
@@ -1040,20 +1098,54 @@
         <strong>[B2B 제안용] 기존 광고의 '새는 구멍 3종' 해결 구조</strong><br />
         1) <strong>메시지 일치</strong>: 릴스 0초 훅("초등 5학년 수능 듣기 만점")이 클릭 직후 첫 화면 H1에 100% 그대로 이어져 3초 이탈 차단.<br />
         2) <strong>첫 화면 신뢰 증명</strong>: 스크롤 전 4대 핵심 실적 배지 + 30초 브랜드 필름 즉시 재생으로 신뢰 확보.<br />
-        3) <strong>무마찰 전환 동선</strong>: 3탭 학년별 로드맵 + 3항목 예약 폼 + 하단 엄지 고정 전화/예약 바로 상담 전환율 극대화.<br />
+        3) <strong>무마찰 전환 동선</strong>: 3탭 학년별 로드맵 + 3항목 예약 폼 + 대표번호 전화·카카오톡 채널 바로 상담 연결로 전환율 극대화.<br />
         <em>→ 신규 원생 2명만 추가 등록되어도 릴스+랜딩 제작비 이상 즉시 회수되는 ROI 구조.</em>
       </div>
     </footer>
 
     <!-- Sticky Thumb-Zone Bottom CTA Bar -->
     <nav class="sticky-bar" aria-label="빠른 상담 메뉴">
-      <a class="sticky-call" href="tel:051-628-8001">📞 전화 상담</a>
-      <a class="sticky-book" href="#booking">입학 상담 · 초·중등 테스트</a>
+      <a class="sticky-call" href="tel:051-628-8001">📞 테스트 전화상담</a>
+      <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
+      <a class="sticky-book kakao-channel-link" href="#">💬 카카오톡 상담 · 일정문의</a>
     </nav>
+    <div id="kakaoToast" class="kakao-toast" role="status" aria-live="polite"></div>
   </main>
 
   <script>
     (function () {
+      // =========================================================================
+      // [★ 카카오톡 채널 / 오픈채팅 링크 입력 위치 ★]
+      // 실제 카카오톡 채널 또는 오픈채팅 URL(예: "https://pf.kakao.com/_xxxxx/chat")만
+      // 아래 따옴표 안에 넣어주시면 페이지 내 모든 카카오톡 상담 버튼에 자동 연결됩니다.
+      // =========================================================================
+      const KAKAO_CHANNEL_URL = "#";
+
+      const kakaoToast = document.getElementById('kakaoToast');
+      let toastTimer = null;
+      function showToast(msg) {
+        if (!kakaoToast) return;
+        kakaoToast.textContent = msg;
+        kakaoToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => kakaoToast.classList.remove('show'), 3200);
+      }
+
+      const isKakaoConfigured = /^https?:\/\//i.test((KAKAO_CHANNEL_URL || '').trim());
+      document.querySelectorAll('.kakao-channel-link').forEach((el) => {
+        if (isKakaoConfigured) {
+          el.setAttribute('href', KAKAO_CHANNEL_URL.trim());
+          el.setAttribute('target', '_blank');
+          el.setAttribute('rel', 'noopener noreferrer');
+        } else {
+          el.setAttribute('href', '#');
+          el.addEventListener('click', (e) => {
+            e.preventDefault();
+            showToast('카카오톡 채널 링크 연결 준비 중입니다. 빠른 상담은 051-628-8001로 전화 주세요.');
+          });
+        }
+      });
+
       // 1. Cinema Reel Play Overlay
       const video = document.getElementById('brandReel');
       const overlay = document.getElementById('reelOverlay');
@@ -1073,16 +1165,16 @@
       // 2. Interactive Grade Roadmap Switcher
       const gradeData = {
         kinder: {
-          tag: '유치부 (5~7세) · 영어 사고력의 첫 단추',
+          tag: '유치부 오전반/오후반 (5~7세) · 영어 사고력의 첫 단추',
           title: '놀이식 암기를 넘어,<br />영어로 생각하고 말하는 감각을 세웁니다',
           bullets: [
             '원어민 몰입 환경에서 듣기·발음·표현의 자연스러운 기초를 다집니다.',
             '파닉스와 스토리북 읽기를 연계해 초등 원서 정독으로 매끄럽게 이어집니다.',
             '초등 진학 시 학원을 옮길 필요 없이 검증된 초등 심화 트랙으로 자연 승급합니다.'
           ],
-          result: '✨ 유치부 안내: 유아 별도 레벨테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.',
-          cta: '유치부 무료 학부모 입학 상담 신청하기 →',
-          chipVal: '유치부 (5~7세 · 학부모 입학상담)'
+          result: '✨ 유치부 오전반/오후반 안내: 유아 별도 레벨테스트 없이 학부모님 1:1 입학 상담 및 원내 안내로 진행됩니다.',
+          cta: '유치부 오전반/오후반 학부모 입학 상담 신청하기 →',
+          chipVal: '유치부 오전반/오후반 (5~7세 · 학부모 입학상담)'
         },
         elem: {
           tag: '초등부 (초1~초6) · 학년의 한계를 넘는 심화 영어',
@@ -1092,8 +1184,8 @@
             '학년이 아닌 초등 정밀 레벨테스트 결과에 따른 실력별 맞춤 반편성을 운영합니다.',
             '원서 정독·에세이·발표 훈련을 통해 중등 내신과 대외 경시대회까지 자연스럽게 연결합니다.'
           ],
-          result: '🏆 초등부 실제 성과: 초5·6 수능 영어 듣기 만점 · TOEIC Bridge 만점 · 동성초 대상 · 고려대 영어대회 수상',
-          cta: '초등부 무료 레벨테스트 신청하기 →',
+          result: '🏆 초등부 실제 성과: 4·5·6학년 수능영어듣기만점 · TOEIC Bridge 만점 · 동성초 영어말하기대회 다수 수상 · 고려대 영어대회 수상',
+          cta: '초등부 레벨테스트 신청하기 →',
           chipVal: '초등부 (초1~초6 · 레벨테스트)'
         },
         mid: {
@@ -1149,7 +1241,7 @@
         document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
       });
 
-      // 3. Form Chips & Zero-Friction Submission
+      // 3. Form Chips & Zero-Friction Submission (전화상담 + 카카오톡 채널 연결)
       gradeChips.forEach((chip) => {
         chip.addEventListener('click', () => selectGradeChip(chip.dataset.val));
       });
@@ -1166,7 +1258,6 @@
       const form = document.getElementById('bookingForm');
       const confirmBox = document.getElementById('confirmBox');
       const confirmSummary = document.getElementById('confirmSummary');
-      const directSmsBtn = document.getElementById('directSmsBtn');
 
       form.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -1184,10 +1275,13 @@
         }).catch(() => {});
 
         const isKinder = grade.startsWith('유치부');
-        const reqLabel = isKinder ? '유치부 입학 상담' : '무료 레벨테스트';
-        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />지금 바로 전화 또는 문자로 연결하시면 가장 빠르게 ${isKinder ? '입학 상담' : '진단'} 일정을 잡으실 수 있습니다.`;
-        const smsText = encodeURIComponent(`[원더랜드 남천점 ${reqLabel} 신청]\n구분: ${grade}\n희망시간: ${timePref}\n연락처: ${phone}`);
-        directSmsBtn.href = `sms:051-628-8001?&body=${smsText}`;
+        const reqLabel = isKinder ? '유치부 오전반/오후반 입학 상담' : '레벨테스트';
+        const copyText = `[원더랜드 남천점 ${reqLabel} 문의]\n구분: ${grade}\n희망시간: ${timePref}\n연락처: ${phone}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(copyText).catch(() => {});
+        }
+
+        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />아래 <strong>테스트 전화상담</strong> 또는 <strong>카카오톡 상담문의</strong>로 연결하시면 가장 빠르게 ${isKinder ? '입학 상담' : '테스트'} 일정을 잡으실 수 있습니다.`;
         confirmBox.classList.add('show');
         confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
