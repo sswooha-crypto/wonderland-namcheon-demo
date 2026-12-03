@@ -356,16 +356,17 @@
     .reel-stage {
       position: relative;
       width: 100%;
-      aspect-ratio: 9 / 12.2;
-      max-height: 450px;
-      border-radius: 13px;
+      max-width: 340px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      border-radius: 14px;
       overflow: hidden;
       background: #060C16;
     }
     .reel-stage video {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
     .reel-play-overlay {
@@ -906,8 +907,8 @@
           <span class="reel-dur">0:30 · 소리 켜고 재생</span>
         </div>
         <div class="reel-stage">
-          <video id="brandReel" playsinline preload="metadata" poster="./assets/reel01_poster.jpg" controls>
-            <source src="./assets/reel01_mobile.mp4" type="video/mp4" />
+          <video id="brandReel" playsinline preload="metadata" poster="./assets/reel01_poster.jpg?v=3" controls>
+            <source src="./assets/reel01_mobile.mp4?v=3" type="video/mp4" />
           </video>
           <div id="reelOverlay" class="reel-play-overlay" role="button" tabindex="0" aria-label="브랜드 필름 재생">
             <div class="play-circle">▶</div>
