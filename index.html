@@ -885,8 +885,8 @@
         <a class="btn-primary" href="#booking">1분 입학 상담 · 초·중등 레벨테스트 예약 →</a>
         <div class="cta-row-2">
           <a class="btn-secondary" href="tel:051-628-8001">📞 테스트 전화상담</a>
-          <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
-          <a class="btn-kakao kakao-channel-link" href="#">💬 카카오톡 상담문의</a>
+          <!-- 원더랜드 남천점 카카오 오픈 1:1 상담방 연결 -->
+          <a class="btn-kakao kakao-channel-link" href="https://open.kakao.com/o/siXxZKZi" target="_blank" rel="noopener noreferrer">💬 카카오톡 1:1 상담문의</a>
         </div>
       </div>
       <p class="hero-note">※ 원더랜드 실제 재원생 및 졸업생 성과 사례 기준 · 유치부 오전반/오후반(유아)은 별도 레벨테스트 없이 학부모 입학 상담으로 진행됩니다.</p>
@@ -1066,8 +1066,8 @@
           <p class="confirm-desc" id="confirmSummary"></p>
           <div class="confirm-actions">
             <a class="mini-btn gold" id="directCallBtn" href="tel:051-628-8001">📞 테스트 전화상담</a>
-            <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
-            <a class="mini-btn kakao kakao-channel-link" id="directKakaoBtn" href="#">💬 카카오톡 상담문의</a>
+            <!-- 원더랜드 남천점 카카오 오픈 1:1 상담방 연결 -->
+            <a class="mini-btn kakao kakao-channel-link" id="directKakaoBtn" href="https://open.kakao.com/o/siXxZKZi" target="_blank" rel="noopener noreferrer">💬 카카오톡 1:1 상담문의</a>
           </div>
         </div>
       </div>
@@ -1083,8 +1083,8 @@
       <div class="map-row">
         <a class="map-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC%20%EA%B4%91%EB%82%A8%EB%A1%9C%2060" target="_blank" rel="noopener">📍 네이버 지도</a>
         <a class="map-link" href="tel:051-628-8001">📞 전화 상담</a>
-        <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
-        <a class="map-link kakao-channel-link" href="#" style="background:rgba(254,229,0,0.14);border-color:rgba(254,229,0,0.45);color:#FEE500;">💬 카톡 문의</a>
+        <!-- 원더랜드 남천점 카카오 오픈 1:1 상담방 연결 -->
+        <a class="map-link kakao-channel-link" href="https://open.kakao.com/o/siXxZKZi" target="_blank" rel="noopener noreferrer" style="background:rgba(254,229,0,0.14);border-color:rgba(254,229,0,0.45);color:#FEE500;">💬 카톡 1:1 문의</a>
       </div>
 
       <p class="footnote">
@@ -1106,8 +1106,8 @@
     <!-- Sticky Thumb-Zone Bottom CTA Bar -->
     <nav class="sticky-bar" aria-label="빠른 상담 메뉴">
       <a class="sticky-call" href="tel:051-628-8001">📞 테스트 전화상담</a>
-      <!-- [카카오톡 채널/오픈채팅 링크 위치] 하단 스크립트의 KAKAO_CHANNEL_URL 값만 교체하면 자동 연결됩니다 -->
-      <a class="sticky-book kakao-channel-link" href="#">💬 카카오톡 상담 · 일정문의</a>
+      <!-- 원더랜드 남천점 카카오 오픈 1:1 상담방 연결 -->
+      <a class="sticky-book kakao-channel-link" href="https://open.kakao.com/o/siXxZKZi" target="_blank" rel="noopener noreferrer">💬 카카오톡 1:1 상담 · 일정문의</a>
     </nav>
     <div id="kakaoToast" class="kakao-toast" role="status" aria-live="polite"></div>
   </main>
@@ -1115,11 +1115,9 @@
   <script>
     (function () {
       // =========================================================================
-      // [★ 카카오톡 채널 / 오픈채팅 링크 입력 위치 ★]
-      // 실제 카카오톡 채널 또는 오픈채팅 URL(예: "https://pf.kakao.com/_xxxxx/chat")만
-      // 아래 따옴표 안에 넣어주시면 페이지 내 모든 카카오톡 상담 버튼에 자동 연결됩니다.
+      // [★ 원더랜드 남천점 카카오톡 오픈 1:1 상담방 URL ★]
       // =========================================================================
-      const KAKAO_CHANNEL_URL = "#";
+      const KAKAO_CHANNEL_URL = "https://open.kakao.com/o/siXxZKZi";
 
       const kakaoToast = document.getElementById('kakaoToast');
       let toastTimer = null;
@@ -1281,7 +1279,7 @@
           navigator.clipboard.writeText(copyText).catch(() => {});
         }
 
-        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />아래 <strong>테스트 전화상담</strong> 또는 <strong>카카오톡 상담문의</strong>로 연결하시면 가장 빠르게 ${isKinder ? '입학 상담' : '테스트'} 일정을 잡으실 수 있습니다.`;
+        confirmSummary.innerHTML = `<strong>${grade}</strong> · 희망시간 <strong>${timePref}</strong> · 연락처 <strong>${phone}</strong><br />문의 내용이 자동 복사되었습니다. 아래 <strong>카카오톡 1:1 상담문의</strong> 버튼을 눌러 붙여넣기하시거나 <strong>테스트 전화상담</strong>으로 바로 ${isKinder ? '입학 상담' : '테스트'} 일정을 잡으실 수 있습니다.`;
         confirmBox.classList.add('show');
         confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
